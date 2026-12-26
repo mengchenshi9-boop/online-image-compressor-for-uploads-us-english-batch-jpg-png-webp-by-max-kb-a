@@ -32,14 +32,14 @@ export default function Batch({t}:{t:typeof batchText}){
  }
  const parts:Row[][]=[];let bytes=0
  for(const row of passed){const n=row.after!.blob.size;if(!parts.length||bytes+n>32000000){parts.push([]);bytes=0}parts.at(-1)!.push(row);bytes+=n}
- return <div data-tool="batch" data-capability="batch" className={files.length?'loaded':'empty'}><ToolFrame id="tool" label={t.start} state={busy===t.working?'working':error?'error':done?'result':'idle'} error="processing">
+ return <div data-tool="batch" data-capability="batch" data-operation="compress" data-state={busy?'working':error?'error':done?'result':'idle'} className={files.length?'loaded':'empty'}><ToolFrame id="tool" label={t.start} state={busy===t.working?'working':error?'error':done?'result':'idle'} error="processing">
  <label className="ss-drop pick" data-over={over?'':undefined} onDragOver={e=>{e.preventDefault();drag(true)}} onDragLeave={()=>drag(false)} onDrop={e=>{e.preventDefault();drag(false);reset(Array.from(e.dataTransfer.files))}}>
- <input ref={picker} type="file" multiple accept="image/png,image/jpeg,image/webp" aria-label={t.choose} data-tool-input="images" onChange={e=>{if(e.target.files?.length)reset(Array.from(e.target.files));e.target.value=''}}/>
+ <input ref={picker} type="file" multiple accept="image/png,image/jpeg,image/webp" aria-label={t.choose} data-tool-input="images" onChange={e=>{if(e.target.files?.length)reset(Array.from(e.target.files))}}/>
  <span className="choose"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 16V3m-6 6 6-6 6 6M3 15v6h18v-6"/></svg>{t.choose}</span><span>{files.length?`${files.length} ${t.selected}`:t.hint}</span></label>
  {limit&&<p role="alert">{t.limit}</p>}
- <Fields columns={3}>{keys.map(k=><Field key={k} label={t[k]}><input type="number" min={1} step={1} inputMode="numeric" data-tool-input={k} id={k} value={values[k]} onChange={e=>{reset(files);edit({...values,[k]:e.target.value})}}/>{invalid===k&&<span role="alert">{t.bad}</span>}</Field>)}</Fields>
+ <Fields columns={3}>{keys.map(k=><Field key={k} label={t[k]}><input type="number" aria-label={t[k]} min={1} step={1} inputMode="numeric" data-tool-input={k} id={k} value={values[k]} onChange={e=>{reset(files);edit({...values,[k]:e.target.value})}}/>{invalid===k&&<span role="alert">{t.bad}</span>}</Field>)}</Fields>
  <PrimaryAction data-tool-primary="" aria-disabled={!busy&&(!files.length||!!invalid||limit)} onClick={start}>{busy?t.stop:files.length?t.start:t.choose}</PrimaryAction>
- {!!files.length&&<button className="quiet" onClick={()=>reset([])}>{t.clear}</button>}
+ {!!files.length&&<button className="quiet" onClick={()=>{if(picker.current)picker.current.value='';reset([])}}>{t.clear}</button>}
  {busy&&<div role="status">{busy} {Math.round(progress)}% {eta?`${eta} ${t.remaining}`:''}<progress aria-label={busy} max="100" value={progress}/></div>}
  {error&&<p role="alert">{error}</p>}
  {rows.length>0&&<div data-tool-output="" aria-label={t.results} role="region" className="checks">

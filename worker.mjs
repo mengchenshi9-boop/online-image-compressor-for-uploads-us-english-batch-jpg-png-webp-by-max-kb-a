@@ -202,6 +202,9 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const relay = await handleShipsiteRelay(request, env); if (relay) return relay;
+    const auth = await handleShipsiteAuth(request, env); if (auth) return auth;
+    if (new URL(request.url).pathname.startsWith("/api/")) return api(request, env);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -247,3 +250,25 @@ export default {
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };
+import {handleShipsiteRelay} from './lib/shipsite-relay.mjs';
+import {handleShipsiteAuth} from './lib/shipsite-auth.mjs';
+async function api(request, env) {
+  const {pathname,origin}=new URL(request.url);
+  const reply=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store'}});
+  const fail=(error,status)=>reply({ok:false,error},status);
+  if(pathname==='/api/pay/status') return reply({ready:false,keysBound:false,mode:'setup',products:[],project:env.SHIPSITE_PROJECT_ID});
+  if(pathname.startsWith('/api/pay/')) return fail('not_available',503);
+  if(pathname==='/api/me') return reply({user:null,plan:'free'});
+  if(pathname!=='/api/_site/contact') return fail('not_found',404);
+  if(request.method!=='POST') return fail('method_not_allowed',405);
+  if(request.headers.get('Origin')!==origin) return fail('forbidden',403);
+  const data=await request.json().catch(()=>null);
+  const {email,message,request_id}=data||{};
+  if(typeof email!=='string'||email.length>254||!/^\S+@[^@\s]+\.[^@\s]+$/.test(email)||typeof message!=='string'||!message.trim()||message.length>4000) return fail('invalid_request',400);
+  if(!env.DB) return fail('storage_unavailable',503);
+  const payload=JSON.stringify({name:'',email,message});
+  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(payload+(request_id||crypto.randomUUID())));
+  const id='msg_'+Array.from(new Uint8Array(digest,0,8),v=>v.toString(16).padStart(2,'0')).join('');
+  await env.DB.prepare('INSERT OR IGNORE INTO shipsite_contact_messages(id,path,payload,created_at) VALUES(?,?,?,?)').bind(id,'/contact/',payload,new Date().toISOString()).run();
+  return reply({ok:true,id});
+}

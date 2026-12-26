@@ -1,0 +1,56 @@
+{
+  "title": "Image Compressor Online | About Our Image Compression Checks",
+  "description": "See how Image Compressor Online decides which files to keep, which to shrink and which to leave out of your download.",
+  "h1": "About Our Image Compression Checks",
+  "heroText": "Image Compressor Online helps people preparing upload forms identify which photos they need to request again.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How files qualify",
+      "body": "Your browser reads the file contents rather than trusting the extension. Animated, damaged or unreadable files stay out of the download.",
+      "steps": [
+        {
+          "title": "Check the original",
+          "body": "The [compressor](/) keeps qualifying originals intact and flags undersized images without enlarging them."
+        },
+        {
+          "title": "Try smaller copies",
+          "body": "For oversized photos, it tries lower quality at the original dimensions before reducing dimensions proportionally. For PNG, it tries resizing only."
+        },
+        {
+          "title": "Verify the copy",
+          "body": "The first same-format copy that passes a fresh size and pixel check goes into the ZIP. The report explains exclusions. See [local file handling](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "What stays up to you",
+      "body": "Choose the crop and make any retouching edits before running the batch. The tool doesn’t convert formats or submit applications."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs the site",
+      "body": "Image Compressor Online is an independent site run by its owner. [Send the owner a question](/contact/) about a file check."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Image Compressor Online",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

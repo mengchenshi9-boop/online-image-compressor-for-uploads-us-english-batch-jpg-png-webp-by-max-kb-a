@@ -1,0 +1,42 @@
+{
+  "title": "Image Compressor Online | Contact Image Compressor Support",
+  "description": "Report a compression result or ask about billing and privacy without sending private photos.",
+  "h1": "Contact Image Compressor Support",
+  "heroText": "Use this form to write to the owner of Image Compressor Online. Leave out photos, filenames, payment details and sign-in codes.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "results",
+      "title": "Unexpected result or missing feature",
+      "body": "For a [batch check](/), include your browser, file format, byte count, dimensions, limits and expected versus actual result. For a feature request, describe the upload requirement you couldn’t meet."
+    },
+    {
+      "id": "account",
+      "title": "Billing and privacy requests",
+      "body": "For a [plan](/pricing/) question, include your account email and payment date. For a [privacy request](/privacy/), specify which record you want to access, correct or delete."
+    },
+    {
+      "id": "decisions",
+      "title": "Upload decisions",
+      "body": "Only the receiving site can explain its review decision or change a submission deadline."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Image Compressor Online",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://site.example/contact/"
+      }
+    ]
+  }
+}

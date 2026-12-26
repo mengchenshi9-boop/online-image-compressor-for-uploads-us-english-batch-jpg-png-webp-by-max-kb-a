@@ -1,0 +1,94 @@
+{
+  "title": "Image Compressor Online for Uploads | Free Batch Compression",
+  "description": "Use Image Compressor Online free to check JPG, PNG and WebP files against upload limits. Download only images that meet the size and pixel requirements.",
+  "h1": "Image Compressor Online for Uploads",
+  "heroText": "Image Compressor Online tries to shrink static JPG, PNG and WebP files in their original formats. Images stay in your browser. See [how we handle data](/privacy/).",
+  "ctas": [
+    {
+      "label": "Compress images",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Check a batch",
+      "body": "Check up to 20 images per batch free without signing in. Split larger sets or [compare larger batches](/pricing/)."
+    },
+    {
+      "id": "rules",
+      "title": "Use the form’s limits",
+      "body": "Copy the receiving site’s three limits as positive whole numbers without units or commas. Fill in any blanks and correct invalid entries before starting.",
+      "steps": [
+        {
+          "title": "Maximum KB per file",
+          "body": "One KB means 1,000 bytes here. The check uses the actual byte count, even when your file manager rounds the size you see."
+        },
+        {
+          "title": "Minimum width and minimum height",
+          "body": "Read dimensions as width first, then height, in pixels. Check the picture upright: [MDN’s image reading guide](https://developer.mozilla.org/en-US/docs/Web/API/Window/createImageBitmap) explains how orientation affects the image a browser reads."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Which files make the ZIP?",
+      "body": "Suppose a form allows 100 KB per photo and requires at least 600 × 600 pixels. These example limits apply to each image, not the folder.",
+      "steps": [
+        {
+          "title": "Keep the square photo",
+          "body": "At exactly 100,000 bytes and 600 pixels on each side, this photo passes unchanged. Both boundaries allow equality."
+        },
+        {
+          "title": "Replace the narrow portrait",
+          "body": "A 90 KB portrait measuring 599 × 800 fails by one pixel. Ask for the uncropped original rather than compressing it again."
+        },
+        {
+          "title": "Check the download",
+          "body": "Only the square photo goes into the archive. Extract it before attaching it to a field that asks for a photo."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "When to try again",
+      "body": "A pass covers only the limits you entered. Check the recipient’s rules for background, framing and accepted formats before submitting.",
+      "items": [
+        {
+          "title": "Still too large",
+          "body": "The [compression attempts](/about/) stop after a limited set of sizes and quality levels. Try a simpler source image with less background detail."
+        },
+        {
+          "title": "No usable output",
+          "body": "A browser may return a different format or no file, as [MDN’s export guide](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) explains. Try another browser or [report the error](/contact/)."
+        },
+        {
+          "title": "Image quality",
+          "body": "Compare fine print and transparent edges with the original at full size. Keep a backup and review the [terms of use](/terms/)."
+        },
+        {
+          "title": "Missing archive",
+          "body": "[ZIP documentation](https://stuk.github.io/jszip/documentation/api_jszip/generate_async.html) notes that browser support varies by output type. If packing fails, try a smaller batch. Download every part if the batch splits."
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "title": "Ready with your files?",
+      "body": "[Compress images now](#tool)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Image Compressor Online",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

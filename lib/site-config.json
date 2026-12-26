@@ -1,0 +1,746 @@
+{
+  "title": "Image Compressor Online for Uploads",
+  "description": "Compress JPG, PNG and WebP images in your browser. Check a maximum file size and minimum dimensions, then download a ZIP of passing files.",
+  "brandName": "Image Compressor Online",
+  "domain": "online-image-compressor-for-uploads-us-english-batch-jpg-png-webp-by-max-kb-a.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Image Compressor Online for Uploads | Free Batch Compression",
+    "description": "Use Image Compressor Online free to check JPG, PNG and WebP files against upload limits. Download only images that meet the size and pixel requirements.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Compress images",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "5a618dfe20bfa140c43c3a440691c70f9b65d0bf8dc2c876d62806d3303ca03c",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:0042837b529c358481ce233051c5ab971d3cec690e34d9e2ad0971441d712f5a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Image Compressor Online | Batch Image Compressor Pricing",
+    "description": "Compare batch image compressor pricing at Image Compressor Online. See how many runs your submission takes on Free and Pro and how renewal works.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "5a618dfe20bfa140c43c3a440691c70f9b65d0bf8dc2c876d62806d3303ca03c",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:4b26ec6a22be0e6a3a293b410dab18a77c3e0a948b32f184c32991d70428164a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Image Compressor Online | About Our Image Compression Checks",
+    "description": "See how Image Compressor Online decides which files to keep, which to shrink and which to leave out of your download.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:7943fc520e51a4c884c07093eb49d01f4426b0aa067d4073f9ba4567f73990ff",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Image Compressor Online | Contact Image Compressor Support",
+    "description": "Report a compression result or ask about billing and privacy without sending private photos.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:21946c56ee21019156aea6a5ed051380f160dffdbea8f858f8a4f1ea152d70dc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Image Compressor Online | Privacy Policy",
+    "description": "What stays in your browser and what happens to account, checkout and support information at Image Compressor Online.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:3ac5c6efd6dc046a911f766b77aba0830ca41a965e9e4ec61e3fd85ea5770639",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Image Compressor Online | Terms of Use",
+    "description": "Read the usage rules, subscription terms, refund rights and limits of responsibility for Image Compressor Online.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:3ab8c3af7447a9969ed25603e758ea9ba053f193616a4fc1d5042794cce69752",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Image Compressor Online | Cookies and Site Data",
+    "description": "How to check and clear cookies for Image Compressor Online, protect downloaded files on a shared device, and ask about site data.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Image Compressor Online | Cookies and Site Data",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:1d43b690cb03d635b0406a9f32079860314dd1c0fa1ff177e42244fc38e8c850",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Image Compressor Online | Pro Refund Policy",
+    "description": "Request a Pro refund for undelivered service, report a duplicate charge, or ask to stop future renewals. See which receipt details to include.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Image Compressor Online | Pro Refund Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:58af67255e2f98482ce1eeadddb2db074163a8e28c1b623c664d2b7db6c08b04",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  }
+],
+  "nav": [
+  {
+    "label": "Compress images",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#66e5b4",
+  "surface": "#ffffff",
+  "text": "#073c33",
+  "accent": "#005846",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "navigationModel": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [],
+  "typeScale": 1.26,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 75,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#66e5b4",
+    "surface": "#ffffff",
+    "text": "#073c33",
+    "accent": "#005846",
+    "secondary": "#d7faed",
+    "gradient": {
+      "angle": 165,
+      "from": "#5ad4a7",
+      "to": "#47bb93"
+    },
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'Asap Condensed', sans-serif"
+  },
+  "variantDefaults": {
+    "primary": "",
+    "secondary": "",
+    "notready": "",
+    "uploadArea": "",
+    "input": "",
+    "select": "",
+    "slider": "",
+    "dropzone": "",
+    "tool": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1,
+      "section": 1.1
+    },
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Which files make the ZIP?",
+    "lede": "Only the square photo goes into the archive."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "三限对位验片，结果对应三输入，失败格显原因",
+            "source": "tool",
+            "capability": "batch"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "source": "rules"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "media",
+            "source": "example",
+            "span": 5
+          },
+          {
+            "type": "steps",
+            "source": "example",
+            "span": 7
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "cards",
+            "source": "limits"
+          },
+          {
+            "type": "actions",
+            "source": "return"
+          }
+        ]
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "三限对位验片，结果对应三输入，失败格显原因",
+              "source": "tool",
+              "capability": "batch"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "rules"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "media",
+              "source": "example",
+              "span": 5
+            },
+            {
+              "type": "steps",
+              "source": "example",
+              "span": 7
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "cards",
+              "source": "limits"
+            },
+            {
+              "type": "actions",
+              "source": "return"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "三限对位验片，结果对应三输入，失败格显原因",
+              "source": "tool",
+              "capability": "batch"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "rules"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "media",
+              "source": "example",
+              "span": 5
+            },
+            {
+              "type": "steps",
+              "source": "example",
+              "span": 7
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "cards",
+              "source": "limits"
+            },
+            {
+              "type": "actions",
+              "source": "return"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "batch",
+    "title": "Check a batch",
+    "jtbd": "Locally compress a batch of static JPG, PNG and WebP files in their original formats, report each file against a maximum KB and minimum pixel width and height, and export only passing files as ZIP.",
+    "inputs": [
+      {
+        "id": "images",
+        "kind": "file",
+        "label": "Choose images",
+        "required": true,
+        "multiple": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "一批手机照片，单张约1200万像素、3至6兆字节，混有静态截图"
+        }
+      },
+      {
+        "id": "maxkb",
+        "kind": "number",
+        "label": "Maximum KB per file",
+        "required": true
+      },
+      {
+        "id": "minwidth",
+        "kind": "number",
+        "label": "Minimum width (px)",
+        "required": true
+      },
+      {
+        "id": "minheight",
+        "kind": "number",
+        "label": "Minimum height (px)",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Batch results",
+      "description": "原格式逐件显示原值、结果、是否通过、失败原因及建议、包内名和对照图。按产品方案逐档尝试，字节不超过千倍上限且两边不低于下限才入包；按件更新预计等待，下载仅含通过项的标准压缩包。"
+    },
+    "acceptance": [
+      {
+        "id": "pixel",
+        "given": {
+          "maxkb": "1",
+          "minwidth": "1",
+          "minheight": "1"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "dot.png"
+          },
+          {
+            "kind": "contains",
+            "value": "0.068 KB"
+          },
+          {
+            "kind": "contains",
+            "value": "2 passed"
+          }
+        ],
+        "files": {
+          "images": {
+            "name": "dot.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="
+          }
+        }
+      },
+      {
+        "id": "pair",
+        "given": {
+          "maxkb": "100",
+          "minwidth": "64",
+          "minheight": "48"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "images",
+            "fixture": "image-png",
+            "count": 2
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "wait",
+            "ms": 900
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "2 passed"
+          },
+          {
+            "do": "download",
+            "target": "Download passing files as ZIP (2)",
+            "type": "zip"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Images and filenames stay in your browser. ZIP creation uses locally bundled JSZip."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Locally compress a batch of static JPG, PNG and WebP files in their original formats, report each file against a maximum KB and minimum pixel width and height, and export only passing files as ZIP."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
+  "runtimePrivacy": {"analytics":"session","requiresConsent":true},
+  "demandSelectionHash": "8758dc3c4bb9aab34d51a7a0d80945f557d0849b97db611febd503fb7b183f5c",
+  "assetPlan": [
+  {
+    "path": "/images/entities/images-per-batch.svg",
+    "subject": "Images per batch",
+    "purpose": "",
+    "alt": "Images per batch",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Images per batch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/larger-batches-per-month.svg",
+    "subject": "Larger batches per month",
+    "purpose": "",
+    "alt": "Larger batches per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Larger batches per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/sign-in.svg",
+    "subject": "Sign-in",
+    "purpose": "",
+    "alt": "Sign-in",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Sign-in",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/runs-for-41-remaining-images.svg",
+    "subject": "Runs for 41 remaining images",
+    "purpose": "",
+    "alt": "Runs for 41 remaining images",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Runs for 41 remaining images",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#66E5B4;--surface:#FFFFFF;--surface-alt:#D7FAED;--text:#073C33;--accent:#005846;--on-accent:#FFFFFF;--line:#367463;--radius:12px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.55}h1,h2,h3{font-family:'Asap Condensed',sans-serif;font-weight:700;text-wrap:balance}.ss-tool{background:white;border-radius:28px}.ss-drop{background:var(--surface-alt);border:2px dashed var(--line)}.ss-drop:hover,.ss-drop.drag-over{background:#AEF3D8}button,input,select{font:inherit;border-radius:12px}input,select,.ss-field-control input{background:white;border:2px solid var(--line);appearance:none}input:hover,select:hover{border-color:#073C33}input[type=range]{accent-color:#005846;background:#367463}input[type=range]::-webkit-slider-thumb{background:#005846;border-radius:50%}button,.ss-primary{background:var(--accent);color:white;font-weight:700;border:none}.ss-secondary{background:white;color:#005846;border:2px solid #005846}button:hover,.ss-secondary:hover,.ss-primary:hover{background:#003F31;color:white}button:active,.ss-primary:active{background:#002C24;transform:translateY(2px)}:focus-visible{outline:3px solid #073C33;outline-offset:3px}button:disabled,input:disabled,select:disabled,.ss-primary[aria-disabled=true],.ss-primary:disabled{opacity:.52}a{color:inherit}a:hover{background:#D7FAED}[data-state=success] [data-tool-output]{animation:arrive .16s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "batch"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Asap+Condensed:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Images",
+    "links": [
+      {
+        "label": "Compress images",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Independent of the sites that receive your photos."
+}

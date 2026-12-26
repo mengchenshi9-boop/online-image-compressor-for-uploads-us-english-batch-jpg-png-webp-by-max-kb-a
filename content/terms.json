@@ -1,0 +1,63 @@
+{
+  "title": "Image Compressor Online | Terms of Use",
+  "description": "Read the usage rules, subscription terms, refund rights and limits of responsibility for Image Compressor Online.",
+  "h1": "Image Compressor Terms of Use",
+  "heroText": "Use Image Compressor Online only for images you have permission to process. Don’t bypass account limits, disrupt the service or use it unlawfully.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "results",
+      "title": "Responsibility for submissions",
+      "body": "Keep originals and review every output from the [compressor](/) before submitting it. We provide the tool as is, without a warranty of image quality, uninterrupted availability or acceptance by another site."
+    },
+    {
+      "id": "liability",
+      "title": "Limits of liability",
+      "body": "Where the law allows, we exclude liability for indirect losses from missed deadlines, lost copies or rejected submissions. Nothing here limits rights or remedies that applicable law protects."
+    },
+    {
+      "id": "billing",
+      "title": "Recurring charges",
+      "body": "Your [chosen plan](/pricing/) renews automatically at the stated monthly or yearly rate until canceled. Hosted checkout shows any tax before you pay."
+    },
+    {
+      "id": "refunds",
+      "title": "Cancellation and refunds",
+      "body": "Cancel anytime in your account to return to Free at the end of your paid period. To end the corresponding access and request a full refund, [contact the owner](/contact/) within seven days of each charge.",
+      "items": [
+        {
+          "title": "Undelivered access",
+          "body": "We refund payments for access we fail to provide. See the [refund policy](/refund/) for the process."
+        }
+      ]
+    },
+    {
+      "id": "termination",
+      "title": "Ending access",
+      "body": "We may suspend or terminate access for misuse or violations of these terms. You can stop using the tool at any time."
+    },
+    {
+      "id": "independence",
+      "title": "Brand references",
+      "body": "This site is independent and is not affiliated with or endorsed by the brands it names."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Image Compressor Online",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

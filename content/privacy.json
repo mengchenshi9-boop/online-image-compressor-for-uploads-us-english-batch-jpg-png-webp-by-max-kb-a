@@ -1,0 +1,66 @@
+{
+  "title": "Image Compressor Online | Privacy Policy",
+  "description": "What stays in your browser and what happens to account, checkout and support information at Image Compressor Online.",
+  "h1": "Image Compressor Privacy Policy",
+  "heroText": "Image Compressor Online processes pictures and settings in your browser for the [batch you request](/). Neither images nor filenames go to our servers.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "files",
+      "title": "Working files and downloads",
+      "body": "Clear the batch to release working files. Downloads remain on your device until you remove them, and [unchanged originals](/about/) may contain metadata."
+    },
+    {
+      "id": "records",
+      "title": "Account and service records",
+      "body": "We use the following information to provide the services you request.",
+      "items": [
+        {
+          "title": "Sign-in",
+          "body": "Our sign-in provider handles your email for access, purchases, receipts and notices. We keep it while the account is open and delete it on request after closure."
+        },
+        {
+          "title": "Subscriptions",
+          "body": "We use payment confirmations and batch counts to verify access and remaining uses. The hosted payment provider holds payment details. We don’t store them."
+        },
+        {
+          "title": "Messages",
+          "body": "The site saves your contact form message for the owner to review and answer."
+        }
+      ]
+    },
+    {
+      "id": "choices",
+      "title": "Your privacy choices",
+      "body": "Optional session analysis requires consent and excludes file contents, inputs, account and payment details. We use no advertising or tracking cookies. See [cookie settings](/cookies/)."
+    },
+    {
+      "id": "rights",
+      "title": "Access or deletion",
+      "body": "[Contact the owner](/contact/) to request access, correction or deletion of your records or to withdraw consent for optional analysis."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Image Compressor Online",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

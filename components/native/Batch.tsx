@@ -38,12 +38,12 @@ export default function Batch({t}:{t:typeof batchText}){
  <span className="choose"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 16V3m-6 6 6-6 6 6M3 15v6h18v-6"/></svg>{t.choose}</span><span>{files.length?`${files.length} ${t.selected}`:t.hint}</span></label>
  {limit&&<p role="alert">{t.limit}</p>}
  <Fields columns={3}>{keys.map(k=><Field key={k} label={t[k]}><input type="number" aria-label={t[k]} min={1} step={1} inputMode="numeric" data-tool-input={k} id={k} value={values[k]} onChange={e=>{reset(files);edit({...values,[k]:e.target.value})}}/>{invalid===k&&<span role="alert">{t.bad}</span>}</Field>)}</Fields>
- <PrimaryAction data-tool-primary="" aria-disabled={!busy&&(!files.length||!!invalid||limit)} onClick={start}>{busy?t.stop:files.length?t.start:t.choose}</PrimaryAction>
+ <PrimaryAction data-jtbd-action="compress" data-tool-primary="" aria-disabled={!busy&&(!files.length||!!invalid||limit)} onClick={start}>{busy?t.stop:files.length?t.start:t.choose}</PrimaryAction>
  {!!files.length&&<button className="quiet" onClick={()=>{if(picker.current)picker.current.value='';reset([])}}>{t.clear}</button>}
  {busy&&<div role="status">{busy} {Math.round(progress)}% {eta?`${eta} ${t.remaining}`:''}<progress aria-label={busy} max="100" value={progress}/></div>}
  {error&&<p role="alert">{error}</p>}
  {rows.length>0&&<div data-tool-output="" aria-label={t.results} role="region" className="checks">
- {done&&<div className="summary"><strong>{passed.length} {t.passed}, {rows.length-passed.length} {t.failed}</strong>{parts.map((part,i)=><button className="download" disabled={!!busy} key={i} onClick={()=>download(part,i)}>{t.zip}{parts.length>1?` ${i+1}/${parts.length}`:''}</button>)}</div>}
+ {done&&<div className="summary"><strong>{passed.length} {t.passed}, {rows.length-passed.length} {t.failed}</strong>{parts.map((part,i)=><button aria-label={`Download passing files as ZIP (${part.length})${parts.length>1?` ${i+1}/${parts.length}`:''}`} className="download" disabled={!!busy} key={i} onClick={()=>download(part,i)}>{t.zip}{parts.length>1?` ${i+1}/${parts.length}`:''}</button>)}</div>}
  {rows.map((r,i)=><article key={i}><div><b>{r.file.name}</b><p>{r.problem||r.name}</p></div>{r.before&&<Preview photo={r.before} title={t.before}/>}{r.after&&<Preview photo={r.after} title={t.after}/>}</article>)}
  </div>}
  </ToolFrame></div>
